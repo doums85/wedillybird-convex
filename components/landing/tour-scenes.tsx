@@ -26,7 +26,7 @@ import {
 
 const DIR = '/landing/tour';
 
-export const TOUR_GUESTS = [
+const TOUR_GUESTS = [
   // Dans l'ordre des portraits guest-1 … guest-6.
   { name: 'Aminata Diallo', side: 'bride' },
   { name: 'Tom Girard', side: 'groom' },
