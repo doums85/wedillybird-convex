@@ -1043,7 +1043,11 @@
         "table": "Table {n}",
         "gallery": "Guest photos",
         "photoCount": "247 photos",
-        "selfie": "One selfie is enough to find your photos."
+        "selfie": "One selfie is enough to find your photos.",
+        "justReplied": "just replied",
+        "yourSelfie": "Your selfie",
+        "youAppear": "{n, plural, one {You're in # photo} other {You're in # photos}}",
+        "searching": "Finding your photos…"
       }
     },
     "heroPhone": {

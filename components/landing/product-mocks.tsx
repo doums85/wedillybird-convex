@@ -271,15 +271,18 @@ export function Stat({
   label,
   value,
   tone,
+  className,
 }: {
   label: string;
   value: number;
   tone?: 'gold' | 'blush';
+  className?: string;
 }) {
   return (
     <div
       className={cn(
         'rounded-2xl border bg-white px-4 py-3',
+        className,
         tone === 'gold'
           ? 'border-[color:var(--color-gold-500)]'
           : 'border-[color:var(--color-border)]',

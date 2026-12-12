@@ -1043,7 +1043,11 @@
         "table": "Table {n}",
         "gallery": "Photos des invités",
         "photoCount": "247 photos",
-        "selfie": "Un selfie suffit pour retrouver ses photos."
+        "selfie": "Un selfie suffit pour retrouver ses photos.",
+        "justReplied": "vient de répondre",
+        "yourSelfie": "Votre selfie",
+        "youAppear": "{n, plural, one {Vous êtes sur # photo} other {Vous êtes sur # photos}}",
+        "searching": "Recherche de vos photos…"
       }
     },
     "heroPhone": {
