@@ -633,16 +633,59 @@
     },
     "manifesto": {
       "chapter": "CHAPTER 02 — THE MANIFESTO",
-      "eyebrow": "Our conviction",
       "title": "A wedding is no longer planned in a PDF.",
-      "lede": "You've probably received an invitation by email. You opened it once, maybe. Printed it? Never. Meanwhile, your guests are texting each other to confirm they're coming, ask for the address, share their photos. That's where a wedding lives today — in the conversation. That's where it should be organised.",
       "before": {
-        "label": "Yesterday",
-        "body": "An overflowing inbox, a shared spreadsheet that goes out of sync, text follow-ups to 47 people that eat up an entire afternoon. The constant doubt: \"did Grandma actually get it?\""
+        "label": "Before",
+        "body": "Emails, a spreadsheet that's never up to date, WhatsApp messages everywhere. And always the same question: “did grandma get it?”"
       },
       "after": {
-        "label": "Today",
-        "body": "Each guest gets their own link and replies in 30 seconds. You watch the replies come in, and follow up with non-responders in 1 click. On the day, you tick off arrivals at the door, even when there is no signal."
+        "label": "Now",
+        "body": "One single list. Each guest replies with their own link, and the reply files itself in the right place."
+      },
+      "list": {
+        "title": "Guest list",
+        "count": "120 guests"
+      },
+      "status": {
+        "yes": "Attending",
+        "yesMany": "Attending",
+        "no": "Not coming",
+        "wait": "No reply yet"
+      },
+      "items": {
+        "i1": {
+          "mess": "RE: RE: Fwd: where's the venue?",
+          "name": "Claire Dubois",
+          "detail": "2 people"
+        },
+        "i2": {
+          "mess": "guests_v7_FINAL(2).xlsx",
+          "name": "The Benali family",
+          "detail": "4 people"
+        },
+        "i3": {
+          "mess": "Did you get the invitation?",
+          "name": "Grandma Odette",
+          "detail": "shuttle from the station"
+        },
+        "i4": {
+          "mess": "Chase the 47 !!",
+          "name": "Julien Roche"
+        },
+        "i5": {
+          "mess": "What time is it again?",
+          "name": "Hugo Lambert",
+          "detail": "vegetarian menu"
+        },
+        "i6": {
+          "mess": "112 unread messages",
+          "name": "Sofia Martin"
+        },
+        "i7": {
+          "mess": "Veggie menu for Paul?",
+          "name": "Antoine & Léa",
+          "detail": "2 people"
+        }
       },
       "pullquote": "After the wedding, all your guests' photos are in one place, and everyone finds their own."
     },
